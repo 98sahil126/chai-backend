@@ -1,0 +1,24 @@
+{
+  "name": "chai-backend",
+  "version": "1.0.0",
+  "description": "a backend at chai aur code channel",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "homepage": "https://github.com/98sahil126/chai-backend#readme",
+  "bugs": {
+    "url": "https://github.com/98sahil126/chai-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/98sahil126/chai-backend.git"
+  },
+  "license": "ISC",
+  "author": "sahil vaghela",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
